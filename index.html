@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Faça o cadastro da empresa</h1>
+    </header>
+    <main>
+        <fieldset>
+            <legend>Cadastro</legend>
+            <label for="name">Insira seu nome:</label>
+            <input class="pergunta" type="text" name="name" placeholder="Nome completo">
+            <br>
+            <label for="email">Insira seu email</label>
+            <input class="pergunta" type="email" name="email" placeholder="exemplo@gmail.com">
+            <br>
+            <label for="idade">Insira a sua idade</label>
+            <input class="pergunta" type="date" name="idade">
+            <br>
+            <label for="senha">Insira a sua senha</label>
+            <input class="pergunta" type="password" name="senha" placeholder="8 caraceres">
+            <br>
+            <label for="CPF">Insira o seu CPF sem espaços</label>
+            <input class="pergunta" type="number" name="CPF" placeholder="xxx/xxx/xxx-xx">
+            <br>
+            <label for="sexo">Insira o sexo que vc se identifica</label>
+            <input class="pergunta" type="radio" name="sexo"> Maculino <input type="radio" name="sexo"> Feminino <input type="radio" name="sexo"> Outro
+            <br>
+            <label for="cidade">Qual a cidade de sua residencia</label>
+            <select type="text" name="cidade">
+                <option value="">Selecione</option>
+                <option value="SP">Sao Paulo</option>
+                <option value="Ba">Bahia</option>
+                <option value="RJ">Rio de Janeiro</option>
+            </select>
+            <br>
+            <br>
+            <label for="qualidades">Quais sao as suas qualidades para nossa empresa?</label>
+            <textarea name="qualidades" type="text"></textarea>
+            <br>
+            <label for="termos">Voce concorda com os termos da empresa?</label>
+            <input type="checkbox" name="termos">       
+        </fieldset>
+    </main>
+    <footer>
+        <h1>Nossas redes socais</h1>
+        <a href="https://github.com/MarcosVidev">Github</a>
+    </footer>
+</body>
+</html>

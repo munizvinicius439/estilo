@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    margin: 10px;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: aquamarine;
+}
+main {
+    margin: 10px;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+footer {
+    margin: 10px;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: aquamarine;
+}
+legend {
+    margin: 10px;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+label {
+    font-size: medium;
+}
